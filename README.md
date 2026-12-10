@@ -1,5 +1,7 @@
 # FORM-20544: Resolution of Yost's FFS3 Conjecture (VADU 2018 Open Problem 3)
 
+[![unsolved-science PR #4867](https://img.shields.io/badge/unsolved--science-PR%20%234867-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4867)
+
 ## Overview
 
 This repository contains a complete, self-contained proof and Lean 4 formalization resolving **Open Problem 3 ("Is FFS3 polytope decomposable?")** from the **Variational Analysis Down Under (VADU 2018) Open Problem Session** (T. H. Bui, S. B. Lindstrom, V. Roshchina, *J. Optim. Theory Appl.* 182 (2019), 430–437; arXiv:1806.01163), proposed by David Yost.
