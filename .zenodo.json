@@ -1,0 +1,23 @@
+{
+  "title": "FORM-20544: Resolution of Yost's FFS3 Conjecture (VADU 2018 Open Problem 3)",
+  "description": "This repository contains a complete, self-contained proof and Lean 4 formalization resolving Open Problem 3 (\"Is FFS3 polytope decomposable?\") from the Variational Analysis Down Under (VADU 2018) Open Problem Session (T. H. Bui, S. B. Lindstrom, V. Roshchina, J. Optim. Theory Appl. 182 (2019), 430–437; arXiv:1806.01163), proposed by David Yost.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1806.01163",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

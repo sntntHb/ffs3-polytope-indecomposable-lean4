@@ -1,6 +1,7 @@
 # FORM-20544: Resolution of Yost's FFS3 Conjecture (VADU 2018 Open Problem 3)
 
 [![unsolved-science PR #4867](https://img.shields.io/badge/unsolved--science-PR%20%234867-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4867)
+[![Verify Lean 4](https://github.com/sntntHb/ffs3-polytope-indecomposable-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/ffs3-polytope-indecomposable-lean4/actions/workflows/verify.yml)
 
 ## Overview
 
